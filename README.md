@@ -190,7 +190,7 @@ $price = '50';
 ยังไม่ได้เพิ่มไฟล์ภาพหน้าจอ `img/p5-shop.png` — เมื่อมีภาพแล้วให้ใช้:
 
 ```markdown
-![หน้า shop.php ที่แสดงผลถูกต้อง]( img/p5-shop.png )
+[หน้า shop.php ที่แสดงผลถูกต้อง](img/p5-shop.png)
 ```
 
 - [x] View page source แล้วไม่พบโค้ด PHP
